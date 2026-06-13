@@ -1,0 +1,8 @@
+{
+  "name": "leo-engine",
+  "version": "1.0.0",
+  "main": "leo.js",
+  "scripts": { "start": "node leo.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.19.0" }
+}
